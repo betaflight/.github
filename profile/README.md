@@ -30,10 +30,9 @@ Betaflight is free, open-source flight control software for every kind of drone,
 
 | Date       | Release | Stage             | Status    |
 | ---------- | ------- | ----------------- | --------- |
-| 26-12-2025 | 2025.12 | Release           | Completed |
-| 01-06-2026 | 2026.6  | Release           | Completed |
 | 01-12-2026 | 2026.12 | Release           | Completed |
 | 01-06-2027 | 2027.6  | Release           |           |
+| 01-12-2027 | 2027.12 | Release           |           |
 
 Two major releases per year, targeting June and December, using CalVer (`YYYY.M.PATCH`). Development phases:
 
